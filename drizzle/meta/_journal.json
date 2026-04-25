@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1776953669723,
+      "tag": "0000_whole_bruce_banner",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1776953771296,
+      "tag": "0001_whole_riptide",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1776953903894,
+      "tag": "0002_adorable_vapor",
+      "breakpoints": true
+    }
+  ]
+}

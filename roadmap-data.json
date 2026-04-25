@@ -1,0 +1,287 @@
+{
+  "title": "Web Development Mastery Roadmap",
+  "subtitle": "Your Path to Becoming a Full-Stack Developer in Rwanda",
+  "tagline": "From Zero to Hero: A Practical Guide for 17-Year-Olds",
+  "phases": [
+    {
+      "id": 1,
+      "name": "Foundations",
+      "duration": "2-3 months",
+      "icon": "🏗️",
+      "color": "#ff8c42",
+      "description": "Master the fundamentals that power the web",
+      "skills": [
+        {
+          "name": "Internet Basics",
+          "topics": ["How DNS works", "HTTP/HTTPS protocols", "Browser mechanics", "Client-Server model"],
+          "resources": [
+            {"title": "MDN Web Docs - How the Web Works", "url": "https://developer.mozilla.org/en-US/docs/Learn", "type": "free"},
+            {"title": "Khan Academy - Internet", "url": "https://www.khanacademy.org/computing/internet-101", "type": "free"}
+          ]
+        },
+        {
+          "name": "HTML5",
+          "topics": ["Semantic HTML", "Forms & Inputs", "Accessibility (A11y)", "SEO Basics"],
+          "resources": [
+            {"title": "FreeCodeCamp - Responsive Web Design", "url": "https://www.freecodecamp.org/learn/responsive-web-design/", "type": "free"},
+            {"title": "MDN HTML Tutorial", "url": "https://developer.mozilla.org/en-US/docs/Learn/HTML", "type": "free"}
+          ]
+        },
+        {
+          "name": "CSS3",
+          "topics": ["Flexbox", "CSS Grid", "Responsive Design", "Animations & Transitions"],
+          "resources": [
+            {"title": "CSS-Tricks Flexbox Guide", "url": "https://css-tricks.com/snippets/css/a-guide-to-flexbox/", "type": "free"},
+            {"title": "MDN CSS Tutorial", "url": "https://developer.mozilla.org/en-US/docs/Learn/CSS", "type": "free"}
+          ]
+        },
+        {
+          "name": "JavaScript Basics",
+          "topics": ["Variables & Data Types", "Functions", "DOM Manipulation", "Events", "Async/Await"],
+          "resources": [
+            {"title": "FreeCodeCamp - JavaScript", "url": "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/", "type": "free"},
+            {"title": "Eloquent JavaScript (Free Book)", "url": "https://eloquentjavascript.net/", "type": "free"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Frontend Development",
+      "duration": "3-4 months",
+      "icon": "🎨",
+      "color": "#ff6b6b",
+      "description": "Build beautiful, interactive user interfaces",
+      "skills": [
+        {
+          "name": "React Fundamentals",
+          "topics": ["Components", "JSX", "Props & State", "Hooks", "React Router"],
+          "resources": [
+            {"title": "React Official Docs", "url": "https://react.dev/", "type": "free"},
+            {"title": "FreeCodeCamp - React Course", "url": "https://www.freecodecamp.org/learn/front-end-development-libraries/react/", "type": "free"}
+          ]
+        },
+        {
+          "name": "Styling & Design",
+          "topics": ["Tailwind CSS", "CSS Modules", "Design Systems", "Responsive Design"],
+          "resources": [
+            {"title": "Tailwind CSS Documentation", "url": "https://tailwindcss.com/docs", "type": "free"},
+            {"title": "Figma Basics for Developers", "url": "https://www.figma.com/", "type": "free"}
+          ]
+        },
+        {
+          "name": "State Management",
+          "topics": ["React Context", "Zustand", "TanStack Query", "Local Storage"],
+          "resources": [
+            {"title": "React Context API Guide", "url": "https://react.dev/reference/react/useContext", "type": "free"},
+            {"title": "Zustand Documentation", "url": "https://github.com/pmndrs/zustand", "type": "free"}
+          ]
+        },
+        {
+          "name": "Build Tools & Performance",
+          "topics": ["Vite", "Webpack Basics", "Code Splitting", "Optimization"],
+          "resources": [
+            {"title": "Vite Documentation", "url": "https://vitejs.dev/", "type": "free"},
+            {"title": "Web Vitals Guide", "url": "https://web.dev/vitals/", "type": "free"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Backend Development",
+      "duration": "3-4 months",
+      "icon": "⚙️",
+      "color": "#ff8c42",
+      "description": "Build powerful server-side applications",
+      "skills": [
+        {
+          "name": "Node.js & Express",
+          "topics": ["Server Basics", "Routing", "Middleware", "REST APIs", "Error Handling"],
+          "resources": [
+            {"title": "Node.js Official Docs", "url": "https://nodejs.org/en/docs/", "type": "free"},
+            {"title": "Express.js Guide", "url": "https://expressjs.com/", "type": "free"}
+          ]
+        },
+        {
+          "name": "Databases",
+          "topics": ["SQL Basics", "PostgreSQL", "MongoDB", "Data Modeling", "Queries"],
+          "resources": [
+            {"title": "PostgreSQL Tutorial", "url": "https://www.postgresql.org/docs/", "type": "free"},
+            {"title": "MongoDB University", "url": "https://university.mongodb.com/", "type": "free"}
+          ]
+        },
+        {
+          "name": "Authentication & Security",
+          "topics": ["JWT Tokens", "OAuth2", "Password Hashing", "CORS", "OWASP Top 10"],
+          "resources": [
+            {"title": "JWT Introduction", "url": "https://jwt.io/introduction", "type": "free"},
+            {"title": "OWASP Security Guide", "url": "https://owasp.org/www-project-top-ten/", "type": "free"}
+          ]
+        },
+        {
+          "name": "APIs & GraphQL",
+          "topics": ["RESTful Design", "GraphQL Basics", "API Documentation", "Versioning"],
+          "resources": [
+            {"title": "REST API Best Practices", "url": "https://restfulapi.net/", "type": "free"},
+            {"title": "GraphQL Official Docs", "url": "https://graphql.org/learn/", "type": "free"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Databases & Data",
+      "duration": "2-3 months",
+      "icon": "🗄️",
+      "color": "#52b788",
+      "description": "Master data storage and retrieval",
+      "skills": [
+        {
+          "name": "Relational Databases",
+          "topics": ["SQL Queries", "Indexes", "Transactions", "Relationships", "Normalization"],
+          "resources": [
+            {"title": "SQL Tutorial", "url": "https://www.w3schools.com/sql/", "type": "free"},
+            {"title": "PostgreSQL Documentation", "url": "https://www.postgresql.org/docs/", "type": "free"}
+          ]
+        },
+        {
+          "name": "NoSQL Databases",
+          "topics": ["MongoDB", "Document Structure", "Aggregation", "Indexing"],
+          "resources": [
+            {"title": "MongoDB Docs", "url": "https://docs.mongodb.com/", "type": "free"},
+            {"title": "NoSQL vs SQL", "url": "https://www.mongodb.com/nosql-explained", "type": "free"}
+          ]
+        },
+        {
+          "name": "Caching & Performance",
+          "topics": ["Redis", "Cache Strategies", "Query Optimization", "Monitoring"],
+          "resources": [
+            {"title": "Redis Documentation", "url": "https://redis.io/documentation", "type": "free"},
+            {"title": "Database Performance Guide", "url": "https://use-the-index-luke.com/", "type": "free"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "DevOps & Deployment",
+      "duration": "2-3 months",
+      "icon": "🚀",
+      "color": "#52b788",
+      "description": "Deploy and maintain your applications",
+      "skills": [
+        {
+          "name": "Version Control",
+          "topics": ["Git Basics", "GitHub", "Branching", "Pull Requests", "Collaboration"],
+          "resources": [
+            {"title": "Git Official Docs", "url": "https://git-scm.com/doc", "type": "free"},
+            {"title": "GitHub Learning Lab", "url": "https://github.com/skills", "type": "free"}
+          ]
+        },
+        {
+          "name": "Hosting & Cloud",
+          "topics": ["Vercel", "Netlify", "Railway", "AWS Basics", "Docker"],
+          "resources": [
+            {"title": "Vercel Documentation", "url": "https://vercel.com/docs", "type": "free"},
+            {"title": "Docker for Beginners", "url": "https://www.docker.com/resources/what-container", "type": "free"}
+          ]
+        },
+        {
+          "name": "CI/CD Pipelines",
+          "topics": ["GitHub Actions", "Testing", "Automated Deployment", "Monitoring"],
+          "resources": [
+            {"title": "GitHub Actions Docs", "url": "https://docs.github.com/en/actions", "type": "free"},
+            {"title": "CI/CD Explained", "url": "https://www.atlassian.com/continuous-delivery/ci-cd", "type": "free"}
+          ]
+        }
+      ]
+    }
+  ],
+  "localResources": [
+    {
+      "name": "kLab",
+      "location": "Kigali",
+      "type": "Innovation Hub",
+      "description": "Open technology hub with FutureKoders program for youth",
+      "website": "https://klab.rw",
+      "contact": "communication@klab.rw"
+    },
+    {
+      "name": "Westerwelle Startup Haus",
+      "location": "Kigali",
+      "type": "Co-working & Bootcamps",
+      "description": "Co-working space with coding bootcamps and maker space",
+      "website": "https://westerwelle-foundation.com",
+      "contact": "info@westerwelle-foundation.com"
+    },
+    {
+      "name": "Andela Learning Community",
+      "location": "Rwanda",
+      "type": "Learning Community",
+      "description": "Network of learners and mentors for tech professionals",
+      "website": "https://andela.com",
+      "contact": "community@andela.com"
+    },
+    {
+      "name": "Girls in ICT Rwanda",
+      "location": "Kigali",
+      "type": "Women in Tech",
+      "description": "Programs for young women in technology",
+      "website": "https://girlsict.rw",
+      "contact": "info@girlsict.rw"
+    }
+  ],
+  "careerPath": [
+    {
+      "age": "17-18",
+      "milestone": "Build Portfolio",
+      "description": "Create 3-5 diverse projects showcasing your skills",
+      "actions": ["Build a personal website", "Create a todo app with React", "Build a simple API", "Deploy projects online"]
+    },
+    {
+      "age": "18-19",
+      "milestone": "Freelance & Contribute",
+      "description": "Start freelancing locally and contributing to open source",
+      "actions": ["Build websites for local businesses", "Contribute to GitHub projects", "Join tech communities", "Network with other developers"]
+    },
+    {
+      "age": "19-20",
+      "milestone": "Internship & Remote Work",
+      "description": "Pursue internships and remote work opportunities",
+      "actions": ["Apply for internships", "Join remote teams", "Build real-world projects", "Expand your network globally"]
+    },
+    {
+      "age": "20+",
+      "milestone": "Professional Growth",
+      "description": "Establish yourself as a professional developer",
+      "actions": ["Specialize in an area", "Lead projects", "Mentor others", "Build your personal brand"]
+    }
+  ],
+  "tips": [
+    {
+      "title": "Build Projects Early",
+      "description": "Don't just watch tutorials. Build real projects from day one. Start with small projects and gradually increase complexity."
+    },
+    {
+      "title": "Join Communities",
+      "description": "Connect with other developers in Rwanda. Visit kLab, join Andela Learning Community, and attend tech meetups."
+    },
+    {
+      "title": "Learn by Doing",
+      "description": "Reading about code is not enough. Write code, make mistakes, debug, and learn from them."
+    },
+    {
+      "title": "Focus on Fundamentals",
+      "description": "Master HTML, CSS, and JavaScript before jumping to frameworks. Strong fundamentals make learning frameworks easier."
+    },
+    {
+      "title": "Stay Updated",
+      "description": "Web development evolves rapidly. Follow tech blogs, podcasts, and newsletters to stay current."
+    },
+    {
+      "title": "Practice Consistently",
+      "description": "Code every day. Even 1-2 hours of focused practice is better than occasional long sessions."
+    }
+  ]
+}

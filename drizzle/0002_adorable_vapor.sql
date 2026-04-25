@@ -1,0 +1,1 @@
+ALTER TABLE `learning_progress` ADD CONSTRAINT `learning_progress_userId_phaseId_unique` UNIQUE(`userId`,`phaseId`);
